@@ -2,6 +2,7 @@
   "name": "docker-restart-gate",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
   "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:4": {},
     "ghcr.io/devcontainers/features/github-cli:1": {}
   },
   "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
