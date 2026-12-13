@@ -60,7 +60,7 @@ Tagged releases (`v1.0.0`, `1.0.0`, etc.) are automatically built, pushed to
 
 ## Development
 
-This repository includes a VS Code [devcontainer](.devcontainer/devcontainer.json) with Node.js 22 and the same lint/format tooling used in CI.
+This repository includes a VS Code [devcontainer](.devcontainer/devcontainer.json) with Node.js 22, Docker (docker-in-docker), and the same lint/format tooling used in CI.
 
 ```sh
 npm install
